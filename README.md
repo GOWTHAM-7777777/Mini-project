@@ -1,2 +1,2 @@
-# Mini_project_COE
+# Miniproject_COE
 Gas sensor detector
