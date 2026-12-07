@@ -1,2 +1,2 @@
-# Mini-project
+# Mini-project coe
 Gas sensor detector
